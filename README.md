@@ -1,6 +1,6 @@
 # Digital Twin & Medical World Model arXiv Daily
 
-Updated on 2026-12-26
+Updated on 2026-12-27
 
 ## digital twin
 
